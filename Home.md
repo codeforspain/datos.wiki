@@ -64,19 +64,4 @@ Ir a:
   * Universidades
   * Zoo
 
-jflsdjflasdjflñajs
-
-jfdlsjfalñd
-
-
-
-jfdlkasjflasj
-
-
-jfladsjflajs
-
-
-jflksdajflñajs
-
-
 ## Geografía (#geografia)
