@@ -125,3 +125,15 @@ Ir a:
     _Formato_: WGS 84
 
     _Licencia_: https://sede.minetur.gob.es/es-ES/Paginas/aviso.aspx#Reutilizacion
+
+  * **Estadios** 
+  
+    _URL_: https://dl.dropboxusercontent.com/u/1442140/estadios_futbol_ES.csv
+
+    _Origen_: [Wikipedia] (https://es.wikipedia.org/wiki/Anexo:Estadios_de_f%C3%BAtbol_de_Espa%C3%B1a)
+
+    _Actualización_: Abril 2016
+
+    _Formato_: WG S84 
+
+    _Licencia_:
