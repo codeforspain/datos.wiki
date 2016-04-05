@@ -5,22 +5,22 @@ Esta es una lista colaborativa de datos abierto de España, vuestra contribució
 Ir a:
 
 - [Geografia] (#geografia)
-  * Comunidades Autónomas
-  * Provincias 
-  * Municipios
-  * Cabos 
-  * Golfos
-  * Montañas
-  * Parques Naturales
-  * Rios
-  * Playas
+  * [Comunidades Autonomas] (#comunidades-autonomas)
+  * [Provincias] (#provincias) 
+  * [Municipios] (#municipios)
+  * [Cabos] (#cabos) 
+  * [Golfos] (#golfos)
+  * [Montañas] (#montañas)
+  * [Parques Naturales] (#parques-naturales)
+  * [Rios] (#rios)
+  * [Playas] (#playas)
 
 - [Transporte](#transporte)
-  * Autobús 
+  * [Autobus] (#autobus) 
     - Estaciones
     - Líneas
     - Horarios
-  * Tren: http://jgsogo.es/renfe-project.html
+  * [Tren] (#tren)
     - Estaciones
     - Líneas
     - Horarios
@@ -68,9 +68,13 @@ Ir a:
 
   * Playas
     **URL**: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
+    
     **Última actualización**: Febrero 2016
+    
     **Formato**: Cartografía digital ETRS89 (SHP, LYR, KMZ), datos (MDB) y documentación adjunta (PDF)
+    
     **Licencia**: Esta información se puede usar de modo libre y gratuito siempre que se mencione al Ministerio de Agricultura, Alimentación y Medio Ambiente (MAGRAMA) como autor y propietario de la información de la siguiente manera: Fuente: Ministerio de Agricultura, Alimentación y Medio Ambiente.
+    
     **Otros enlaces de interés**: 
       + [Sistema de Información de la Guía de Playas] (http://www.magrama.gob.es/es/costas/servicios/guia-playas/default.aspx)
       + [Visor Guía de Playas] (http://sig.magrama.es/guia-playas/)
@@ -79,6 +83,7 @@ Ir a:
       + [Leyenda de la ficha de playa (PDF)] (http://sig.magrama.es/docs/Costas/InformacionBordeLitoral/Playas/Leyenda.pdf)
 
 ### Transporte
+  * Tren http://jgsogo.es/renfe-project.html
 
 ### Direcciones
 
