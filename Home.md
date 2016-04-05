@@ -116,7 +116,11 @@ Ir a:
 
   * Estaciones de servicio y Postes Marítimos (embarcaciones) (actualización precios diarios)
 
-    **URL**: http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0
+    **URL**
+
+      http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0
+
+      https://sede.minetur.gob.es/es-ES/datosabiertos/catalogo/precios-carburantes
 
     **Origen**: Ministerio de Industria, Energía y Turismo
 
@@ -124,4 +128,4 @@ Ir a:
 
     **Formato**: WGS 84
 
-    **Licencia**
+    **[Licencia]** (https://sede.minetur.gob.es/es-ES/Paginas/aviso.aspx#Reutilizacion)
