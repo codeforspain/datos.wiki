@@ -16,20 +16,20 @@ Ir a:
   * [Playas] (#playas)
 
 - [Transporte](#transporte)
-  * [Autobus] (#autobus) 
+  * Autobus
     - Estaciones
     - Líneas
     - Horarios
-  * [Tren] (#tren)
+  * Tren
     - Estaciones
     - Líneas
     - Horarios
-  * [Metro] (#metro)
+  * Metro
     - Estaciones
     - Líneas
     - Horarios
-  * [Paradas de Taxi] (#taxi)
-  * [Carriles bici] (#bici)
+  * Paradas de Taxi
+  * Carriles bici
 
 - [Direcciones](#direcciones)
 
@@ -67,8 +67,9 @@ Ir a:
 ### Geografia
 
   * Playas
+
     **URL**: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
-    
+
     **Última actualización**: Febrero 2016
     
     **Formato**: Cartografía digital ETRS89 (SHP, LYR, KMZ), datos (MDB) y documentación adjunta (PDF)
@@ -83,7 +84,9 @@ Ir a:
       + [Leyenda de la ficha de playa (PDF)] (http://sig.magrama.es/docs/Costas/InformacionBordeLitoral/Playas/Leyenda.pdf)
 
 ### Transporte
-  ###  * Tren http://jgsogo.es/renfe-project.html
+  * Tren 
+
+    Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
 
 ### Direcciones
 
