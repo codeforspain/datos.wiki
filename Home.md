@@ -83,7 +83,7 @@ Ir a:
       + [Leyenda de la ficha de playa (PDF)] (http://sig.magrama.es/docs/Costas/InformacionBordeLitoral/Playas/Leyenda.pdf)
 
 ### Transporte
-  ####* Tren http://jgsogo.es/renfe-project.html
+  ###  * Tren http://jgsogo.es/renfe-project.html
 
 ### Direcciones
 
