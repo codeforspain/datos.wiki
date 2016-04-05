@@ -88,10 +88,23 @@ Ir a:
   * Tren: Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
 
 ### Direcciones
-  * [Open Addresses] (https://openaddresses.io/): The free and open global address collection
+  * [Open Addresses] (https://openaddresses.io/): La coleción libre y gratis de direcciones (datos tratados).
 
     Catastro y direcciones [(blog post)] (http://blog-idee.blogspot.com.es/2014/03/actualizacion-de-los-datos-de-descarga.html)
 
     [Licencia] (http://www.catastro.minhap.es/ayuda/legislacion/ovc/resoluciondgc20110323_tfs.pdf)
 
 ### Lugares
+
+  * Aeropuertos 
+  
+    **URL**: Diversas fuentes y Wikipedia: https://es.wikipedia.org/wiki/Aeropuertos_de_Espa%C3%B1a
+
+    **Última actualización**: Abril 2016
+
+    **Formato**: WGS 84 
+
+    **Licencia**:
+
+    **Otros enlaces de interés**: 
+      + ...
