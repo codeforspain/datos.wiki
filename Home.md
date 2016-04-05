@@ -24,16 +24,16 @@ Ir a:
     - Estaciones
     - Líneas
     - Horarios
-  * Metro
+  * [Metro] (#metro)
     - Estaciones
     - Líneas
     - Horarios
-  * Paradas de Taxi
-  * Carriles bici
+  * [Paradas de Taxi] (#taxi)
+  * [Carriles bici] (#bici)
 
 - [Direcciones](#direcciones)
 
-- [Sitios](#sitios)
+- [Lugares](#lugares)
   * Acuarios 
   * Aeropuertos
   * Bancos
