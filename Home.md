@@ -66,19 +66,19 @@ Ir a:
 
 ### Geografia
 
-  * Playas
+  * **Playas**
 
-    **URL**: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
+    __URL__: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
 
-    **Origen**: Ministerio de Agricultura, Alimentación y Medio Ambiente
+    __Origen__: Ministerio de Agricultura, Alimentación y Medio Ambiente
 
-    **Última actualización**: Febrero 2016
+    __Última actualización__: Febrero 2016
     
-    **Formato**: Cartografía digital ETRS89 (SHP, LYR, KMZ), datos (MDB) y documentación adjunta (PDF)
+    __Formato__: Cartografía digital ETRS89 (SHP, LYR, KMZ), datos (MDB) y documentación adjunta (PDF)
     
-    **Licencia**: Esta información se puede usar de modo libre y gratuito siempre que se mencione al Ministerio de Agricultura, Alimentación y Medio Ambiente (MAGRAMA) como autor y propietario de la información de la siguiente manera: Fuente: Ministerio de Agricultura, Alimentación y Medio Ambiente.
+    __Licencia__: Esta información se puede usar de modo libre y gratuito siempre que se mencione al Ministerio de Agricultura, Alimentación y Medio Ambiente (MAGRAMA) como autor y propietario de la información de la siguiente manera: Fuente: Ministerio de Agricultura, Alimentación y Medio Ambiente.
     
-    **Otros enlaces de interés**: 
+    __Otros enlaces de interés__: 
       + [Sistema de Información de la Guía de Playas] (http://www.magrama.gob.es/es/costas/servicios/guia-playas/default.aspx)
       + [Visor Guía de Playas] (http://sig.magrama.es/guia-playas/)
       + [IDE-Catálogo de metadatos] (http://www.magrama.gob.es/ide/metadatos/index.html?srv=metadata.show&uuid=d8db2101-16ba-4d75-8935-f511d15982a8)
@@ -116,11 +116,7 @@ Ir a:
 
   * Estaciones de servicio y Postes Marítimos (embarcaciones) (actualización precios diarios)
 
-    **URL**
-
-      http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0
-
-      https://sede.minetur.gob.es/es-ES/datosabiertos/catalogo/precios-carburantes
+    **URL**: [Geopartal Gasolineras] (http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0) o [Minetur] (https://sede.minetur.gob.es/es-ES/datosabiertos/catalogo/precios-carburantes)
 
     **Origen**: Ministerio de Industria, Energía y Turismo
 
@@ -128,4 +124,4 @@ Ir a:
 
     **Formato**: WGS 84
 
-    **[Licencia]** (https://sede.minetur.gob.es/es-ES/Paginas/aviso.aspx#Reutilizacion)
+    **Licencia**: https://sede.minetur.gob.es/es-ES/Paginas/aviso.aspx#Reutilizacion
