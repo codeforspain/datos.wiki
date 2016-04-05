@@ -64,9 +64,9 @@ Ir a:
   * Universidades
   * Zoo
 
-### Geografia
+## Geografia
 
-  * **Playas**
+  * ###**Playas**
 
     _URL_: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
 
