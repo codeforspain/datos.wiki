@@ -64,4 +64,4 @@ Ir a:
   * Universidades
   * Zoo
 
-### [Geografía]
+### Geografía
