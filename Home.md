@@ -85,24 +85,24 @@ Ir a:
       + [Información del servicio (PDF)] (http://sig.magrama.es/Docs/PDFServiciosProd1/GuiaPlayas.pdf)
       + [Leyenda de la ficha de playa (PDF)] (http://sig.magrama.es/docs/Costas/InformacionBordeLitoral/Playas/Leyenda.pdf)
 
-### Transporte
+## Transporte
 
-  * **Tren**
+  * ###**Tren**
 
     - Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
 
     - Positren: http://positren.nebulacodex.com/?pos=39.297362,-3.700473,7
 
-### Direcciones
+## Direcciones
   * [Open Addresses] (https://openaddresses.io/): La coleción libre y gratis de direcciones (datos tratados).
 
        _Catastro y direcciones_: [(blog post)] (http://blog-idee.blogspot.com.es/2014/03/actualizacion-de-los-datos-de-descarga.html)
 
        _Licencia_: http://www.catastro.minhap.es/ayuda/legislacion/ovc/resoluciondgc20110323_tfs.pdf
 
-### Lugares
+## Lugares
 
-  * **Aeropuertos** 
+  * ###**Aeropuertos** 
   
     _URL_: https://dl.dropboxusercontent.com/u/1442140/aeropuertos_ES.csv
 
@@ -114,7 +114,7 @@ Ir a:
 
     _Licencia_:
 
-  * **Estaciones de servicio, Postes Marítimos (embarcaciones) y actualización de precios diarios**.
+  * ###**Estaciones de servicio, Postes Marítimos (embarcaciones) y actualización de precios diarios**.
 
     _URL_: [Geopartal Gasolineras] (http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0) o [Minetur] (https://sede.minetur.gob.es/es-ES/datosabiertos/catalogo/precios-carburantes)
 
@@ -126,7 +126,7 @@ Ir a:
 
     _Licencia_: https://sede.minetur.gob.es/es-ES/Paginas/aviso.aspx#Reutilizacion
 
-  * **Estadios** 
+  * ###**Estadios** 
   
     _URL_: https://dl.dropboxusercontent.com/u/1442140/estadios_futbol_ES.csv
 
