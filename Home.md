@@ -70,6 +70,8 @@ Ir a:
 
     **URL**: http://www.magrama.gob.es/es/cartografia-y-sig/ide/descargas/costas-medio-marino/guia-playas-descargas.aspx
 
+    **Origen**: Ministerio de Agricultura, Alimentación y Medio Ambiente
+
     **Última actualización**: Febrero 2016
     
     **Formato**: Cartografía digital ETRS89 (SHP, LYR, KMZ), datos (MDB) y documentación adjunta (PDF)
@@ -85,7 +87,11 @@ Ir a:
 
 ### Transporte
 
-  * Tren: Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
+  * Tren
+
+    - Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
+
+    - [Positren] (http://positren.nebulacodex.com/?pos=39.297362,-3.700473,7)
 
 ### Direcciones
   * [Open Addresses] (https://openaddresses.io/): La coleción libre y gratis de direcciones (datos tratados).
@@ -98,13 +104,24 @@ Ir a:
 
   * Aeropuertos 
   
-    **URL**: Diversas fuentes y Wikipedia: https://es.wikipedia.org/wiki/Aeropuertos_de_Espa%C3%B1a
+    **URL**: https://dl.dropboxusercontent.com/u/1442140/aeropuertos_ES.csv
+
+    **Origen**: [Wikipedia] (https://es.wikipedia.org/wiki/Aeropuertos_de_Espa%C3%B1a)
 
     **Última actualización**: Abril 2016
 
-    **Formato**: WGS 84 
+    **Formato**: WG S84 
 
     **Licencia**:
 
-    **Otros enlaces de interés**: 
-      + ...
+  * Estaciones de servicio y Postes Marítimos (embarcaciones) (actualización precios diarios)
+
+    **URL**: http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0
+
+    **Origen**: Ministerio de Industria, Energía y Turismo
+
+    **Actualización**: Diaria
+
+    **Formato**: WGS 84
+
+    **Licencia**
