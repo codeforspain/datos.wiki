@@ -16,26 +16,26 @@ Ir a:
   * [Playas] (#playas)
 
 - [Transporte](#transporte)
-  * Autobus
+  * [Autobus] (#autobus)
     - Estaciones
     - Líneas
     - Horarios
-  * Tren
+  * [Tren] (#tren)
     - Estaciones
     - Líneas
     - Horarios
-  * Metro
+  * [Metro] (#metro)
     - Estaciones
     - Líneas
     - Horarios
-  * Paradas de Taxi
-  * Carriles bici
+  * [Paradas de Taxi] (#taxi)
+  * [Carriles bici] (#bici)
 
 - [Direcciones](#direcciones)
 
 - [Lugares](#lugares)
   * Acuarios 
-  * Aeropuertos
+  * [Aeropuertos] (#aeropuerto)
   * Bancos
   * Bancos
   * Bibliotecas públicas
@@ -47,9 +47,9 @@ Ir a:
   * Comisarías
   * Embajadas
   * Estaciones de Bomberos
-  * Estaciones de Servicio (Gasolineras)
+  * [Estaciones de Servicio] (#estaciones-servicio) (Gasolineras)
   * Estaciones Sky
-  * Estadios
+  * [Estadios] (#estadios)
   * Estancos
   * Farmacias
   * Galerías Arte
