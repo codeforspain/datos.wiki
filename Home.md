@@ -8,12 +8,13 @@ Ir a:
   * Comunidades Autónomas
   * Provincias 
   * Municipios
-  * Playas
-  * Montañas
-  * Rios
   * Cabos 
   * Golfos
+  * Montañas
   * Parques Naturales
+  * Rios
+  * Playas
+
 - [Transporte](#transporte)
   * Autobús 
     - Estaciones
@@ -29,36 +30,38 @@ Ir a:
     - Horarios
   * Paradas de Taxi
   * Carriles bici
+
 - [Direcciones](#direcciones)
+
 - [Sitios](#sitios)
-  * Aeropuertos
   * Acuarios 
+  * Aeropuertos
   * Bancos
+  * Bancos
+  * Bibliotecas públicas
   * Cajeros automáticos
-  * Estancos
-  * Farmacias
-  * Museos
-  * Galerías Arte
-  * Bancos
   * Campings
+  * Castillos
   * Catedrales
+  * Colegios 
+  * Comisarías
   * Embajadas
   * Estaciones de Bomberos
-  * Comisarías
+  * Estaciones Sky
+  * Estadios
+  * Estancos
+  * Farmacias
+  * Galerías Arte
   * Gasolineras
   * Gimnasios
-  * Colegios 
   * Hospitales
-  * Bibliotecas públicas
-  * Parkings públicos
+  * Museos
   * Oficinas de Correos
-  * Estadios
+  * Parkings públicos
+  * Pistas padel
+  * Pistas tenis
+  * Puertos
   * Universidades
   * Zoo
-  * Puertos
-  * Pistas Sky
-  * Pistas tenis
-  * Pistas padel
-  * Castillos
 
-## Geografía
+## Geografía (#geografia)
