@@ -35,7 +35,7 @@ Ir a:
 
 - [Lugares](#lugares)
   * Acuarios 
-  * [Aeropuertos] (#aeropuerto)
+  * [Aeropuertos] (#aeropuertos)
   * Bancos
   * Bancos
   * Bibliotecas públicas
