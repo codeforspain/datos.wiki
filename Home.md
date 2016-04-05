@@ -4,7 +4,16 @@ Esta es una lista colaborativa de datos abierto de España, vuestra contribució
 
 Ir a:
 
-- [Geografía política](#geografia-politica)
+- [Geografía](#geografia)
+  * Comunidades Autónomas
+  * Provincias 
+  * Municipios
+  * Playas
+  * Montañas
+  * Rios
+  * Cabos 
+  * Golfos
+  * Parques Naturales
 - [Transporte](#transporte)
   * Autobús 
     - Estaciones
@@ -19,26 +28,37 @@ Ir a:
     - Líneas
     - Horarios
   * Paradas de Taxi
+  * Carriles bici
 - [Direcciones](#direcciones)
 - [Sitios](#sitios)
   * Aeropuertos
   * Acuarios 
   * Bancos
-  * Cajeros
+  * Cajeros automáticos
   * Estancos
   * Farmacias
   * Museos
   * Galerías Arte
-  * 
-- [Conference](#conference)
-- [Content Blocking](#content-blocking)
-- [Developer](#developer)
-- [Finance](#finance)
-- [Games](#games)
-- [Health](#health)
-- [Keyboards](#keyboards)
-- [Location](#location)
-- [Media](#media)
+  * Bancos
+  * Campings
+  * Catedrales
+  * Embajadas
+  * Estaciones de Bomberos
+  * Comisarías
+  * Gasolineras
+  * Gimnasios
+  * Colegios 
+  * Hospitales
+  * Bibliotecas públicas
+  * Parkings públicos
+  * Oficinas de Correos
+  * Estadios
+  * Universidades
+  * Zoo
+  * Puertos
+  * Pistas Sky
+  * Pistas tenis
+  * Pistas padel
+  * Castillos
 
-
-## Geografía política
+## Geografía
