@@ -90,9 +90,7 @@ Ir a:
 ### Direcciones
   * [Open Addresses] (https://openaddresses.io/): The free and open global address collection
 
-    https://github.com/openaddresses/openaddresses/tree/c008cdcdd1ff5c8cf358341950e39c6f4b82959f/sources/es
-
-    http://blog-idee.blogspot.com.es/2014/03/actualizacion-de-los-datos-de-descarga.html
+    Catastro y direcciones [(blog post)] (http://blog-idee.blogspot.com.es/2014/03/actualizacion-de-los-datos-de-descarga.html)
 
     [Licencia] (http://www.catastro.minhap.es/ayuda/legislacion/ovc/resoluciondgc20110323_tfs.pdf)
 
