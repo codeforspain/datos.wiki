@@ -47,13 +47,13 @@ Ir a:
   * Comisarías
   * Embajadas
   * Estaciones de Bomberos
-  * [Estaciones de Servicio] (#estaciones-servicio) (Gasolineras)
   * Estaciones Sky
   * [Estadios] (#estadios)
   * Estancos
   * Farmacias
   * Galerías Arte
   * Gimnasios
+  * [Gasolineras] (#gasolineras) 
   * Hospitales
   * Museos
   * Oficinas de Correos
@@ -114,7 +114,9 @@ Ir a:
 
     _Licencia_:
 
-  * ###**Estaciones de servicio, Postes Marítimos (embarcaciones) y actualización de precios diarios**.
+  * ###**Gasolineras**
+    
+    Estaciones de servicio, postes marítimos para embarcaciones y actualización de precios diarios
 
     _URL_: [Geopartal Gasolineras] (http://geoportalgasolineras.es/descargas.do?tipoBusqueda=0) o [Minetur] (https://sede.minetur.gob.es/es-ES/datosabiertos/catalogo/precios-carburantes)
 
