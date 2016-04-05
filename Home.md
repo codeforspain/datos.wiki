@@ -4,7 +4,7 @@ Esta es una lista colaborativa de datos abierto de España, vuestra contribució
 
 Ir a:
 
-- [Geografia] (#geografia)
+- [Geograf&iacute;a] (#geografia)
   * Comunidades Autónomas
   * Provincias 
   * Municipios
@@ -64,4 +64,4 @@ Ir a:
   * Universidades
   * Zoo
 
-### Geografia
+### Geograf&iacute;a
