@@ -1,6 +1,6 @@
 # :es: Datos abiertos de España :es:
 
-Esta es una lista colaborativa de datos abierto de España, vuestra contribución es valiosa y bienvenida :smile:  
+Esta es una lista colaborativa de datos abiertos de España, vuestra contribución es valiosa y bienvenida :smile:  
 
 Ir a:
 
