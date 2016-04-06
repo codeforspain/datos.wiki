@@ -89,7 +89,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Barrios**
 
-  * ###**Códigos Postales**
+  * ###**Codigos Postales**
 
   _URL_: https://medium.com/r/?url=https%3A%2F%2Fwww.google.com%2Ffusiontables%2FDataSource%3Fdocid%3D1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo%23map%3Aid%3D3
 
