@@ -82,6 +82,8 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
 ## Regiones administrativas
 
+  Esta gema de Ruby tiene información sobre España https://github.com/hexorx/countries
+
   * ###**Comunidades Autonomas**
 
     _URL_: http://www.ine.es/daco/daco42/codmun/cod_ccaa.htm
