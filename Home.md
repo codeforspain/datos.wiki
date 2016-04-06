@@ -1,16 +1,28 @@
 # :es: Datos abiertos de España :es:
 
-Esta es una lista colaborativa de datos abiertos de España, vuestra contribución es valiosa y bienvenida :smile:  
+Esta es una lista colaborativa de datos de España. Vuestra contribución es valiosa y bienvenida :smile:
 
-Ir a:
+Buscamos datos que puedan ser reutilizados por otras personas. No queremos volcar la lista entera de datos abiertos de las comunidades, si no solo aquellos datos más comunes (códigos postales, aeropuertos, población, etc). Para contribuir edita esta página y añade el título, descripción y enlace a la fuente. Puede ser un sitio oficial, no oficial o enlace a tu Dropbox o Drive si está compartiendo una fuente que filtraste.
 
-- [Geografia] (#geografia)
+Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos correctos y en el formato que más nos interese para compartir.
+
+## Categorías
+
+- [Regiones administrativas] (#regiones-administrativas)
   * [Comunidades Autonomas] (#comunidades-autonomas)
   * [Provincias] (#provincias) 
   * [Municipios] (#municipios)
+  * [Barrios] (#barrios)
+  * [Códigos Postales] (#codigos-postales)
+  * [Comarcas] (#comarcas)
+  * [Regiones censales] (#regiones-censales)
+  * [Calles] (#calles)
+
+- [Geografia] (#geografia)
   * [Cabos] (#cabos) 
   * [Golfos] (#golfos)
   * [Montañas] (#montañas)
+  * [Picos] (#picos)
   * [Parques Naturales] (#parques-naturales)
   * [Rios] (#rios)
   * [Playas] (#playas)
@@ -31,12 +43,9 @@ Ir a:
   * [Paradas de Taxi] (#taxi)
   * [Carriles bici] (#bici)
 
-- [Direcciones](#direcciones)
-
 - [Lugares](#lugares)
   * Acuarios 
   * [Aeropuertos] (#aeropuertos)
-  * Bancos
   * Bancos
   * Bibliotecas públicas
   * Cajeros automáticos
@@ -47,7 +56,7 @@ Ir a:
   * Comisarías
   * Embajadas
   * Estaciones de Bomberos
-  * Estaciones Sky
+  * Estaciones Ski
   * [Estadios] (#estadios)
   * Estancos
   * Farmacias
