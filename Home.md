@@ -42,7 +42,8 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     - Líneas
     - Horarios
   * Paradas de Taxi
-  * Estaciones de bici pública
+  * [Estaciones de bici pública] (#estaciones-de-bici-pública)
+    - Valencia
   * Carriles bici
   * Aparcamientos públicos (por zonas)
   * Aparacamientos privados
@@ -170,6 +171,11 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     - Proyecto de Javier G. Sogo: http://jgsogo.es/renfe-project.html
 
     - Positren: http://positren.nebulacodex.com/?pos=39.297362,-3.700473,7
+
+  * ###**Estaciones de bici pública**
+      * **Valencia**
+          + [Ubicación Estaciones] (http://www.valenbisi.es/service/carto)
+          + [Detalle Estación] (http://www.valenbisi.es/service/stationdetails/valence/15)
 
 ## Direcciones
   * [Open Addresses] (https://openaddresses.io/): La coleción libre y gratis de direcciones (datos tratados).
