@@ -9,27 +9,27 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 ## Categorías
 
 - [Regiones administrativas] (#regiones-administrativas)
-  * [Comunidades Autonomas] (#comunidades-autonomas)
-  * [Provincias] (#provincias) 
-  * [Diputaciones] (#diputaciones) 
-  * [Municipios] (#municipios)
-  * [Barrios] (#barrios)
+  * Comunidades Autonomas
+  * Provincias
+  * Diputaciones
+  * Municipios
+  * Barrios
   * [Códigos Postales] (#codigos-postales)
-  * [Comarcas] (#comarcas)
-  * [Regiones censales] (#regiones-censales)
-  * [Calles] (#calles)
+  * Comarcas
+  * Regiones censales
+  * Calles
 
 - [Geografia] (#geografia)
-  * [Cabos] (#cabos) 
-  * [Golfos] (#golfos)
-  * [Montañas] (#montañas)
-  * [Picos] (#picos)
-  * [Parques Naturales] (#parques-naturales)
-  * [Rios] (#rios)
+  * Cabos
+  * Golfos
+  * Montañas
+  * Picos
+  * Parques Naturales
+  * Rios
   * [Playas] (#playas)
 
 - [Transporte](#transporte)
-  * [Autobus] (#autobus)
+  * Autobus
     - Estaciones
     - Líneas
     - Horarios
@@ -37,12 +37,15 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     - Estaciones
     - Líneas
     - Horarios
-  * [Metro] (#metro)
+  * Metro
     - Estaciones
     - Líneas
     - Horarios
-  * [Paradas de Taxi] (#taxi)
-  * [Carriles bici] (#bici)
+  * Paradas de Taxi
+  * Estaciones de bici pública
+  * Carriles bici
+  * Aparcamientos públicos (por zonas)
+  * Aparacamientos privados
 
 - [Lugares](#lugares)
   * Acuarios 
@@ -89,7 +92,9 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * ###**Códigos Postales**
 
   _URL_: https://medium.com/r/?url=https%3A%2F%2Fwww.google.com%2Ffusiontables%2FDataSource%3Fdocid%3D1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo%23map%3Aid%3D3
+
  _Origen_: Correos
+
  _Notas_: Los polígonos no están completos, hay que revisarlos
 
   * ###**Comarcas**
