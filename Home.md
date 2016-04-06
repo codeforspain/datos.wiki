@@ -155,7 +155,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Bibliotecas publicas** 
 
-    _ Datos de bibliotecas públicas exportables a formato excel. 
+    _Datos de bibliotecas públicas exportables a formato excel_. 
 
     _URL_: [Directorio de bibliotecas] (http://directoriobibliotecas.mcu.es/portada.html).
 
