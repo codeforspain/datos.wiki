@@ -11,6 +11,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 - [Regiones administrativas] (#regiones-administrativas)
   * [Comunidades Autonomas] (#comunidades-autonomas)
   * [Provincias] (#provincias) 
+  * [Diputaciones] (#diputaciones) 
   * [Municipios] (#municipios)
   * [Barrios] (#barrios)
   * [Códigos Postales] (#codigos-postales)
@@ -72,6 +73,30 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * Puertos
   * Universidades
   * Zoo
+
+## Regiones administrativas
+
+  * ###**Comunidades Autonomas**
+
+  * ###**Provincias**
+
+  * ###**Diputaciones**
+
+  * ###**Municipios**
+
+  * ###**Barrios**
+
+  * ###**Códigos Postales**
+
+  _URL_: https://medium.com/r/?url=https%3A%2F%2Fwww.google.com%2Ffusiontables%2FDataSource%3Fdocid%3D1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo%23map%3Aid%3D3
+ _Origen_: Correos
+ _Notas_: Los polígonos no están completos, hay que revisarlos
+
+  * ###**Comarcas**
+
+  * ###**Regiones censales**
+
+  * ###**Calles**
 
 ## Geografia
 
