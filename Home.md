@@ -133,13 +133,25 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Barrios**
 
-  * ###**Codigos Postales**
+  * ###**Códigos Postales**
 
-  _URL_: https://www.google.com/fusiontables/DataSource?docid=1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo#map:id=3
+    1. _URL_: https://www.google.com/fusiontables/DataSource?docid=1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo#map:id=3
 
- _Origen_: Correos
+       _Origen_: Correos
 
- _Notas_: Los polígonos no están completos, hay que revisarlos
+       _Notas_: Los polígonos no están completos, hay que revisarlos
+
+    2. _URL_: [Geometrías de los códigos postales en España en un único Shapefile] (https://dl.dropboxusercontent.com/u/1442140/codigos-postales-ES.zip) o bien [la fuente original por provincias] (http://www.cartociudad.es/portal/web/guest/que-es-cartociudad)
+       
+       _Origen_: [CartoCiudad] (http://www.cartociudad.es/portal/web/guest/) | [Centro Nacional de Información Geográfica] (http://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=02122)
+
+       _Actualización_: Noviembre 2015 
+
+       _Formato_: EPSG:4258 - ETRS89
+
+       _Licencia_: [Open Geospatial Consortium] (http://www.opengeospatial.org/)
+
+       _Nota_: La unión de los shapefiles de cada una de las provincias es de elaboración propia y es el primer archivo enlazado.
 
   * ###**Comarcas**
 
