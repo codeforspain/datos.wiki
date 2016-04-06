@@ -51,7 +51,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * Acuarios 
   * [Aeropuertos] (#aeropuertos)
   * Bancos
-  * Bibliotecas públicas
+  * [Bibliotecas públicas] (#bibliotecas-publicas)
   * Cajeros automáticos
   * Campings
   * Castillos
@@ -152,6 +152,18 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     _Formato_: WG S84 
 
     _Licencia_:
+
+  * ###**Bibliotecas publicas** 
+
+    _ Datos de bibliotecas públicas exportables a formato excel. 
+
+    _URL_: [Directorio de bibliotecas] (http://directoriobibliotecas.mcu.es/portada.html).
+
+    _Origen_: Ministerio de Educación, Cultura y Deporte
+
+    _Actualización_: ??
+
+    _Licencia_: ??
 
   * ###**Gasolineras**
     
