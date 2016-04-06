@@ -81,11 +81,35 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Comunidades Autonomas**
 
+
+
   * ###**Provincias**
+
+
+    _URL_: http://www.ine.es/daco/daco42/codmun/codmun11/11codmunmapa.htm
+
+    _Origen_: Instituto Nacional Estadística
+
+    _Última actualización_: 1 Enero 2011
+    
+    _Formato_: Excel
+    
+    _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
+
 
   * ###**Diputaciones**
 
   * ###**Municipios**
+
+    _URL_: http://www.ine.es/daco/daco42/codmun/codmun11/11codmunmapa.htm
+
+    _Origen_: Instituto Nacional Estadística
+
+    _Última actualización_: 1 Enero 2011
+    
+    _Formato_: Excel
+    
+    _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
 
   * ###**Barrios**
 
