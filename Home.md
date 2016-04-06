@@ -78,6 +78,8 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * Universidades
   * Zoo
 
+- [Otros](#otros)
+
 ## Regiones administrativas
 
   * ###**Comunidades Autonomas**
@@ -265,3 +267,10 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
       _Formato_: PDF
 
       _Licencia_:  ??
+
+## Otros
+
+  * ##**RAE**
+
+  https://github.com/raul/rae-downloader para descargar las palabras, hecho por @raul
+  https://github.com/javierhonduco/nebrija para acceder a la rae, hecho por @javierhonduco
