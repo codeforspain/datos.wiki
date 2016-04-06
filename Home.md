@@ -240,8 +240,8 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
       _Actualización_: 21 de Marzo 2016
 
-      _Formato_: WG S84 
+      _Formato_: ETRS89 / ETRS-TM30  
 
-      _Licencia_: ?
+      _Licencia_:  [Creative Commons Reconocimiento 3.0] (http://creativecommons.org/licenses/by/3.0/)
 
    
