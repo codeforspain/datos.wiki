@@ -232,7 +232,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Farmacias y Botiquines** 
   
-    - Euskadi Farmacias y Botiquines
+    - Euskadi
       
       _URL_: [Farmacias] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Farmacias.zip) y [Botiquines] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Botiquines.zip)
 
