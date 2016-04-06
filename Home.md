@@ -1,6 +1,6 @@
 # :es: Datos abiertos de España :es:
 
-Esta es una lista colaborativa de datos de España. Vuestra contribución es valiosa y bienvenida :smile:
+Esta es una lista colaborativa de datos de España. Esperamos vuestra contribución :smile:
 
 Buscamos datos que puedan ser reutilizados por otras personas. No queremos volcar la lista entera de datos abiertos de las comunidades, si no solo aquellos datos más comunes (códigos postales, aeropuertos, población, etc). Para contribuir edita esta página y añade el título, descripción y enlace a la fuente. Puede ser un sitio oficial, no oficial o enlace a tu Dropbox o Drive si está compartiendo una fuente que filtraste.
 
