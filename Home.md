@@ -2,7 +2,7 @@
 
 Esta es una lista colaborativa de datos de España. Esperamos vuestra contribución :smile:
 
-En este artículo podéis ver el [origen de esta iniciativa](https://medium.com/@fesja/codeforspain-una-iniciativa-para-mejorar-espa%C3%B1a-programando-9c4c8225d19#.263mvgcox). Buscamos datos que puedan ser reutilizados por otras personas. No queremos volcar la lista entera de datos abiertos de las comunidades, si no solo aquellos datos más comunes (códigos postales, aeropuertos, población, etc). Para contribuir edita esta página y añade el título, descripción y enlace a la fuente. Puede ser un sitio oficial, no oficial o enlace a tu Dropbox o Drive si está compartiendo una fuente que filtraste.
+En [este artículo podéis ver el origen de esta iniciativa](https://medium.com/@fesja/codeforspain-una-iniciativa-para-mejorar-espa%C3%B1a-programando-9c4c8225d19#.263mvgcox). Buscamos datos que puedan ser reutilizados por otras personas. No queremos volcar la lista entera de datos abiertos de las comunidades, si no solo aquellos datos más comunes (códigos postales, aeropuertos, población, etc). Para contribuir edita esta página y añade el título, descripción y enlace a la fuente. Puede ser un sitio oficial, no oficial o enlace a tu Dropbox o Drive si está compartiendo una fuente que filtraste.
 
 Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos correctos y en el formato que más nos interese para compartir.
 
