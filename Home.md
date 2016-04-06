@@ -19,7 +19,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * Regiones censales
   * Calles
 
-- [Geografia] (#geografia)
+- [Geografía] (#geografia)
   * Cabos
   * Golfos
   * Montañas
