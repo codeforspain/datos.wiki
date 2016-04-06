@@ -9,7 +9,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 ## Categorías
 
 - [Regiones administrativas] (#regiones-administrativas)
-  * Comunidades Autonomas
+  * Comunidades Autonomas(#comunidades-autonomas)
   * [Provincias](#provincias)
   * Diputaciones
   * [Municipios](#municipios)
@@ -81,10 +81,20 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Comunidades Autonomas**
 
+    _URL_: http://www.ine.es/daco/daco42/codmun/cod_ccaa.htm
 
+    _Origen_: Instituto Nacional Estadística
+
+    _Última actualización_: 1 Enero 2011
+    
+    _Formato_: HTML
+    
+    _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
+
+   _Otros enlaces de interés_:
+   - Gema de Ruby [INE Places](https://github.com/populatetools/ine-places) para trabajar con autonomías, provincias y municipios.
 
   * ###**Provincias**
-
 
     _URL_: http://www.ine.es/daco/daco42/codmun/codmun11/11codmunmapa.htm
 
@@ -96,6 +106,8 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     
     _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
 
+   _Otros enlaces de interés_:
+   - Gema de Ruby [INE Places](https://github.com/populatetools/ine-places) para trabajar con autonomías, provincias y municipios.
 
   * ###**Diputaciones**
 
@@ -110,6 +122,9 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     _Formato_: Excel
     
     _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
+
+   _Otros enlaces de interés_:
+   - Gema de Ruby [INE Places](https://github.com/populatetools/ine-places) para trabajar con autonomías, provincias y municipios.
 
   * ###**Barrios**
 
