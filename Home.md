@@ -232,16 +232,16 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Farmacias y Botiquines** 
   
-    -Euskadi Farmacias y Botiquines
+    - Euskadi Farmacias y Botiquines
+      
+      _URL_: [Farmacias] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Farmacias.zip) y [Botiquines] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Botiquines.zip)
 
-        _URL_: [Farmacias] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Farmacias.zip) y [Botiquines] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Botiquines.zip)
+      _Origen_: [geoEuskadi] (http://www.geo.euskadi.eus/s69-15375/es/)
 
-        _Origen_: [geoEuskadi] (http://www.geo.euskadi.eus/s69-15375/es/)
+      _Actualización_: 21 de Marzo 2016
 
-        _Actualización_: 21 de Marzo 2016
+      _Formato_: ETRS89 / ETRS-TM30  
 
-        _Formato_: ETRS89 / ETRS-TM30  
-
-        _Licencia_:  [Creative Commons Reconocimiento 3.0] (http://creativecommons.org/licenses/by/3.0/)
+      _Licencia_:  [Creative Commons Reconocimiento 3.0] (http://creativecommons.org/licenses/by/3.0/)
 
    
