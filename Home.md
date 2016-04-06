@@ -70,7 +70,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * [Gasolineras] (#gasolineras) 
   * Hospitales
   * Museos
-  * Oficinas de Correos
+  * [Oficinas de Correos] (#oficinas-de-correos)
   * Parkings públicos
   * Pistas padel
   * Pistas tenis
@@ -253,4 +253,15 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
       _Licencia_:  [Creative Commons Reconocimiento 3.0] (http://creativecommons.org/licenses/by/3.0/)
 
-   
+  * ###**Oficinas de correos**
+    - Madrid
+
+      _URL_: [Oficinas] (http://www.madrid.org/cs/Satellite?blobcol=urldata&blobheader=application%2Fpdf&blobheadername1=Content-disposition&blobheadername2=cadena&blobheadervalue1=filename%3DOficinas+de+correo+20-01-15.pdf&blobheadervalue2=language%3Des%26site%3DPortalCiudadano&blobkey=id&blobtable=MungoBlobs&blobwhere=1352864188744&ssbinary=true)
+
+      _Origen_: [madrid.org] (http://www.madrid.org)
+
+      _Actualización_: ??
+
+      _Formato_: PDF
+
+      _Licencia_:  ??
