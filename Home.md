@@ -63,7 +63,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
   * Estaciones Ski
   * [Estadios] (#estadios)
   * Estancos
-  * Farmacias
+  * [Farmacias y Botiquines] (#farmacias-botiquines)
   * Galerías Arte
   * Gimnasios
   * [Gasolineras] (#gasolineras) 
@@ -229,3 +229,18 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
     _Formato_: WG S84 
 
     _Licencia_:
+
+  * ###**Farmacias y Botiquines** 
+  
+    -Euskadi Farmacias y Botiquines
+      _URL_: [Farmacias] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Farmacias.zip) y [Botiquines] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Botiquines.zip)
+
+      _Origen_: [geoEuskadi] (http://www.geo.euskadi.eus/s69-15375/es/)
+
+      _Actualización_: 21 de Marzo 2016
+
+      _Formato_: WG S84 
+
+      _Licencia_: ?
+
+   
