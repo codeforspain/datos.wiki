@@ -133,7 +133,7 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
   * ###**Barrios**
 
-  * ###**Códigos Postales**
+  * ###**Codigos Postales**
 
     1. _URL_: https://www.google.com/fusiontables/DataSource?docid=1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo#map:id=3
 
