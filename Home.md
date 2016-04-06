@@ -10,9 +10,9 @@ Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos 
 
 - [Regiones administrativas] (#regiones-administrativas)
   * Comunidades Autonomas
-  * Provincias
+  * [Provincias](#provincias)
   * Diputaciones
-  * Municipios
+  * [Municipios](#municipios)
   * Barrios
   * [Códigos Postales] (#codigos-postales)
   * Comarcas
