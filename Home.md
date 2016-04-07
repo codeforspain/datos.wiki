@@ -111,7 +111,7 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   * ###**Provincias**
 
-    _URL_: http://www.ine.es/daco/daco42/codmun/codmun11/11codmunmapa.htm
+    _URL_: http://www.ine.es/daco/daco42/codmun/cod_provincia.htm
 
     _Origen_: Instituto Nacional Estadística
 
@@ -128,11 +128,11 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   * ###**Municipios**
 
-    _URL_: http://www.ine.es/daco/daco42/codmun/codmun11/11codmunmapa.htm
+    _URL_: http://www.ine.es/daco/daco42/codmun/codmun16/16codmunmapa.htm
 
     _Origen_: Instituto Nacional Estadística
 
-    _Última actualización_: 1 Enero 2011
+    _Última actualización_: 1 Enero 2016
     
     _Formato_: Excel
     
