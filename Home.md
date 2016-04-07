@@ -167,9 +167,20 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   * ###**Regiones censales**
 
-  _URL_: https://team.cartodb.com/u/andrew/tables/spain_census2011/public
+    1. _URL_: [Instituto Nacional de Estadistica] (http://www.ine.es/censos2011_datos/cen11_datos_resultados_seccen.htm) Geometrias censales y multitud de datos censales.
+      
+       _Actualización_: 2011
+
+       _Formato_: EPSG:3042 - ETRS89 / ETRS-TM30
+
+       _Licencia_: 
+
+       _Notas_: Cuidado con el encoding del shapefile, usar windows-1252, las tildes y ñ de otra manera no salen bien.
+
+    2. _URL_: https://team.cartodb.com/u/andrew/tables/spain_census2011/public
   
-  _Actualización_: 2011
+       _Actualización_: 2011
+    
 
   * ###**Calles**
 
