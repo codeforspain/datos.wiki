@@ -10,6 +10,11 @@
 * Pro Bono Público, hace 5 años empezaron a hacer algo parecido a lo que estamos hablando.
    * https://probp.jottit.com/repositorio_datos_p%C3%BAblicos
    * https://datospublicos.jottit.com/
+* IDE – Infraestructura de Datos Especiales 
+  * CNIG http://centrodedescargas.cnig.es/CentroDescargas/cambiarMenu.do?destino=presentacion 
+  * En general estos repositorios son conocidos como IDE, Infraestructuras de Datos Espaciales. Tanto a nivel nacional como autonómico (y a veces menor), se puede encontrar un listado en http://idee.es
+  * En la Universidad de Extremadura organicé un sistema similar que podéis ver en http://secad.unex.es/conocimiento/
+
 
 ### Blogs
 
