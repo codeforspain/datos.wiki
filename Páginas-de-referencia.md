@@ -1,3 +1,5 @@
+### Fuentes Referencia
+
 * Datos del gobierno de España: http://datos.gob.es/
 * Instituto Geográfico Nacional: http://centrodedescargas.cnig.es/CentroDescargas/index.jsp
 * CartoCiudad: http://www.cartociudad.es/portal/web/guest/datos-contiene
@@ -7,3 +9,7 @@
 * Pro Bono Público, hace 5 años empezaron a hacer algo parecido a lo que estamos hablando.
    * https://probp.jottit.com/repositorio_datos_p%C3%BAblicos
    * https://datospublicos.jottit.com/
+
+### Blogs
+
+* [Consejo Superior Geográfico] (http://blog-idee.blogspot.com.es/)
