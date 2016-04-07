@@ -1,5 +1,6 @@
 * Datos del gobierno de España http://datos.gob.es/
 * Datos de Universidad de Extremadura http://secad.unex.es/conocimiento/index.php?
+* Navarra: [Open Data] (http://www.gobiernoabierto.navarra.es/es/open-data) | [Infraestructura de datos Espaciales de Navarra] (http://idena.navarra.es/Portal/Descargar)
 
 * Pro Bono Público, hace 5 años empezaron a hacer algo parecido a lo que estamos hablando.
    * https://probp.jottit.com/repositorio_datos_p%C3%BAblicos
