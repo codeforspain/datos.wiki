@@ -15,6 +15,7 @@ Estamos hablando de como empezar en la pestaña Issues:
 * [¿Reformatear o enlazar a la fuente original?](https://github.com/codeforspain/datos/issues/8)
 * [¿Cómo actualizar los datos?](https://github.com/codeforspain/datos/issues/9)
 * [Licencias de las fuentes que cojamos](https://github.com/codeforspain/datos/issues/10)
+* [Experiencias con iniciativas parecidas a esta](https://github.com/codeforspain/datos/issues/11)
 
 ## Categorías
 - [Regiones administrativas] (#regiones-administrativas)
