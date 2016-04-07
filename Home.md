@@ -243,6 +243,7 @@ Estamos hablando de como empezar en la pestaña Issues:
     _Licencia_: ??
 
    - Galicia
+
      _URL_:[Datos Xunta de Galicia] (http://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0230/rede-bibliotecas-galicia)
      
      _Origen_: [Consellería de Cultura, Educación e Ordenación Universitaria] (http://www.edu.xunta.es/portal/)
