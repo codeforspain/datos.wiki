@@ -242,6 +242,17 @@ Estamos hablando de como empezar en la pestaña Issues:
 
     _Licencia_: ??
 
+   - Galicia
+     _URL_:[Datos Xunta de Galicia] (http://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0230/rede-bibliotecas-galicia)
+     
+     _Origen_: [Consellería de Cultura, Educación e Ordenación Universitaria] (http://www.edu.xunta.es/portal/)
+
+
+     _Formato_: CSV,KML
+
+     _Licencia_: [Creative Commons Recoñecemento 3.0 ] (http://creativecommons.org/licenses/by/3.0/es/deed.gl)
+
+
   * ###**Gasolineras**
     
     _Estaciones de servicio, postes marítimos para embarcaciones y actualización de precios diarios_.
