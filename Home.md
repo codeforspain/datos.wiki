@@ -128,18 +128,26 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   * ###**Municipios**
 
-    _URL_: http://www.ine.es/daco/daco42/codmun/codmun16/16codmunmapa.htm
+    1. _URL_: http://www.ine.es/daco/daco42/codmun/codmun16/16codmunmapa.htm
 
-    _Origen_: Instituto Nacional Estadística
+        _Origen_: Instituto Nacional Estadística
 
-    _Última actualización_: 1 Enero 2016
+        _Última actualización_: 1 Enero 2016
     
-    _Formato_: Excel
+        _Formato_: Excel
     
-    _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
+        _Licencia_: [Condiciones generales INE](http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout#)
+
+    2. _URL_: http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCallejeroCodigos.asmx?op=ConsultaMunicipioCodigos
+
+        _Origen_: Direccion General del Catastro
+  
+        _Formato_: XML Soap    
 
    _Otros enlaces de interés_:
    - Gema de Ruby [INE Places](https://github.com/populatetools/ine-places) para trabajar con autonomías, provincias y municipios.
+- [Scripts para descargar los datos en formato JSON](https://github.com/inigoflores/spanish-administrative-data)
+
 
   * ###**Barrios**
 
