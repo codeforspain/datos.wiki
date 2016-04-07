@@ -6,8 +6,17 @@ En [este artículo podéis ver el origen de esta iniciativa](https://medium.com/
 
 Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos correctos y en el formato que más nos interese para compartir.
 
-## Categorías
+## Discusiones iniciales
 
+Estamos hablando de como empezar en la pestaña Issues:
+
+* [¿Cuáles son los 10 tipos de datos más necesarios?](https://github.com/codeforspain/datos/issues/6)
+* [¿Qué formatos y estándares deberíamos seguir?](https://github.com/codeforspain/datos/issues/7)
+* [¿Reformatear o enlazar a la fuente original?](https://github.com/codeforspain/datos/issues/8)
+* [¿Cómo actualizar los datos?](https://github.com/codeforspain/datos/issues/9)
+* [Licencias de los datos que cogemos](https://github.com/codeforspain/datos/issues/10)
+
+## Categorías
 - [Regiones administrativas] (#regiones-administrativas)
   * [Comunidades Autonomas](#comunidades-autonomas)
   * [Provincias](#provincias)
