@@ -27,7 +27,7 @@ Estamos hablando de como empezar en la pestaña Issues:
   * [Códigos Postales] (#codigos-postales)
   * Comarcas
   * [Regiones censales] (#regiones-censales)
-  * Calles
+  * [Calles](#calles)
 
 - [Geografía] (#geografia)
   * Cabos
@@ -192,6 +192,9 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   * ###**Calles**
 
+  A conseguir: Tabla con los tipos de via usados por el catastro (CL, AV, CJ, etc.) y su correspondencia con los usados por la AEAT (CALLE, AVDA, CJTO)
+
+
 ## Geografia
 
   * ###**Playas**
@@ -333,3 +336,7 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   https://github.com/raul/rae-downloader para descargar las palabras, hecho por @raul
   https://github.com/javierhonduco/nebrija para acceder a la rae, hecho por @javierhonduco
+
+  * ##**Diseño**
+
+  Diseñar en svg las banderas de ayuntamientos, municipios
