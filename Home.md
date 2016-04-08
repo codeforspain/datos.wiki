@@ -340,3 +340,7 @@ Estamos hablando de como empezar en la pestaña Issues:
   * ##**Diseño**
 
   Diseñar en svg las banderas de ayuntamientos, municipios
+  Wikipedia puede ayudar un poco en este proceso, ya que existe una página dedicada a Banderas de España, Comunidades, Provincias y Municipios: 
+  [1] - https://es.wikipedia.org/wiki/Anexo:Banderas_de_Espa%C3%B1a
+  [2] - https://es.wikipedia.org/wiki/Anexo:Municipios_de_Espa%C3%B1a
+  
