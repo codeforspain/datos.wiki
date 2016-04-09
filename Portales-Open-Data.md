@@ -70,6 +70,7 @@
     * [A Coruña](https://smart.coruna.es/OpenData/COR/index.html#)
   * La Rioja
     * [Open Data](http://www.larioja.org/dato-abierto-rioja/es?)
+    * [IDE La Rioja](https://www.iderioja.larioja.org/)
   * Melilla
     * Open Data – ¿no tiene?
     * [Puerto de Melilla](https://sede.puertodemelilla.gob.es:444/portal/index.php/datos-abiertos.html)
