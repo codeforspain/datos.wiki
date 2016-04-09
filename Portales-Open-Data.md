@@ -9,6 +9,8 @@
     * [CNIG](http://centrodedescargas.cnig.es/CentroDescargas/cambiarMenu.do?destino=presentacion) 
     * En general estos repositorios son conocidos como IDE, Infraestructuras de Datos Espaciales. Tanto a nivel nacional como autonómico (y a veces menor), se puede encontrar un listado en http://idee.es
   * [Ministerio de Agricultura, Alimentación y Medio Ambiente](http://servicios2.marm.es/sia/visualizacion/descargas/capas.jsp)
+  * [AEMET - Agencia Estatal de Meterología] (http://www.aemet.es/es/datos_abiertos/catalogo)
+  * [Atlas Climático Digital de la Península Ibérica] (http://opengis.uab.es/wms/iberia/index.htm)
 
 * España otros
   * CartoCiudad [http://www.cartociudad.es/portal/web/guest/datos-contiene]
