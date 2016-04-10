@@ -193,14 +193,29 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
 
   * ###**Tipos de Vía**
 
-    Tipos de via usados por el catastro (CL, AV, CJ, etc.) y su correspondencia con los usados por la AEAT (CALLE, AVDA, CJTO).
+    1. _URL_: [INE: Fichero con el tipo de vías](http://www.ine.es/ss/Satellite?blobcol=urldata&blobheader=text%2Fplain&blobheadername1=Content-Disposition&blobheadervalue1=attachment%3B+filename%3Dtipovias.txt&blobkey=urldata&blobtable=MungoBlobs&blobwhere=603%2F266%2Ftipovias.txt&ssbinary=true) (.txt)
 
-    _URL_: http://www.agenciatributaria.es/AEAT.internet/Inicio/Ayuda/Tablas_auxiliares_de_domicilios__provincias__municipios____/Tabla_de_Tipos_de_Vias/Tabla_de_Tipos_de_Vias.shtml
-
-    _Origen_: Agencia Tributaria
+        _Origen_: INE
    
-    _Formato_: Texto de ancho fijo
+        _Formato_: Texto de ancho fijo
+
     
+    2. _URL_: [Servicios Web del Catastro: Anexo I - Tipos de Vía](http://www.catastro.meh.es/ws/webservices_catastro.pdf) (.pdf)
+
+        _Origen_: Catastro
+   
+        _Formato_: PDF
+
+        _Notas_: Es preferible extraer los datos del [Formulario de consulta de datos catastrales](https://www1.sedecatastro.gob.es/OVCFrames.aspx?TIPO=CONSULTA).
+
+
+    3. _URL_: [AEAT: Tabla de Tipos de Vía](http://www.agenciatributaria.es/AEAT.internet/Inicio/Ayuda/Tablas_auxiliares_de_domicilios__provincias__municipios____/Tabla_de_Tipos_de_Vias/Tabla_de_Tipos_de_Vias.shtml)
+
+        _Origen_: Agencia Tributaria
+   
+        _Formato_: Texto de ancho fijo
+
+        _Notas_: Tipos de via usados por el catastro (CL, AV, CJ, etc.) y su correspondencia con los usados por la AEAT (CALLE, AVDA, CJTO).
 
 
 ## Geografia
