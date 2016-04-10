@@ -36,7 +36,7 @@ Si reformateamos los datos de una fuente, vamos a pedir el script documentado pa
 [Hilo de discusión](https://github.com/codeforspain/datos/issues/9)
 
 
-### Enlaces interesados sacados de los debates
+### Enlaces interesantes compartidos en los debates
 
 * W3C working draft [Publishing Open Government Data](https://www.w3.org/TR/gov-data/)
 * [10 principios de datos abiertos para administraciones] (http://sunlightfoundation.com/policy/documents/ten-open-data-principles/)
