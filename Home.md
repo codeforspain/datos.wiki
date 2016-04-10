@@ -347,3 +347,6 @@ Estamos hablando de como empezar en la pestaña Issues:
 
   [2] - https://es.wikipedia.org/wiki/Anexo:Municipios_de_Espa%C3%B1a
   
+   * ##**Listados de fuentes**
+
+   306 fuentes nacionales y centenares fuentes resto del mundo https://docs.google.com/spreadsheets/d/160LcfM37rqds6RHlX3nMDMaDokL1d6jQfjyB3VgB1x4/edit#gid=633707916
