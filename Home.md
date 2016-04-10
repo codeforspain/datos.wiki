@@ -191,9 +191,16 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
        _Actualización_: 2011
     
 
-  * ###**Calles**
+  * ###**Tipos de Vía**
 
-  A conseguir: Tabla con los tipos de via usados por el catastro (CL, AV, CJ, etc.) y su correspondencia con los usados por la AEAT (CALLE, AVDA, CJTO)
+    Tipos de via usados por el catastro (CL, AV, CJ, etc.) y su correspondencia con los usados por la AEAT (CALLE, AVDA, CJTO).
+
+    _URL_: http://www.agenciatributaria.es/AEAT.internet/Inicio/Ayuda/Tablas_auxiliares_de_domicilios__provincias__municipios____/Tabla_de_Tipos_de_Vias/Tabla_de_Tipos_de_Vias.shtml
+
+    _Origen_: Agencia Tributaria
+   
+    _Formato_: Texto de ancho fijo
+    
 
 
 ## Geografia
