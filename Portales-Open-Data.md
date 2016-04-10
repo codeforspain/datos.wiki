@@ -95,6 +95,8 @@
    * https://probp.jottit.com/repositorio_datos_p%C3%BAblicos
    * https://datospublicos.jottit.com/
 
+* Civio: algunos de sus [conjuntos de datos liberados](https://github.com/civio/civio/wiki/Conjuntos-de-datos), y el [código de sus proyectos](https://github.com/civio).
+
 ### Blogs
 
 * [Consejo Superior Geográfico] (http://blog-idee.blogspot.com.es/)
