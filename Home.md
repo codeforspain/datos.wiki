@@ -6,16 +6,17 @@ En [este artículo podéis ver el origen de esta iniciativa](https://medium.com/
 
 Toda esta lista la tendremos que filtrar para asegurarnos tener todos los datos correctos y en el formato que más nos interese para compartir.
 
-## Discusiones iniciales
+## Debates iniciales
 
-Estamos hablando de como empezar en la pestaña Issues:
+En **[está página del wiki estamos reflejando las decisiones ya acordadas](https://github.com/codeforspain/datos/wiki/Decisiones-tomadas)**.
+
+En la pestaña Issues estamos debatiendo los siguientes temas:
 
 * [¿Cuáles son los 10 tipos de datos más necesarios?](https://github.com/codeforspain/datos/issues/6)
-* [¿Qué formatos y estándares deberíamos seguir?](https://github.com/codeforspain/datos/issues/7)
-* [¿Reformatear o enlazar a la fuente original?](https://github.com/codeforspain/datos/issues/8)
-* [¿Cómo actualizar los datos?](https://github.com/codeforspain/datos/issues/9)
-* [Licencias de las fuentes que cojamos](https://github.com/codeforspain/datos/issues/10)
+* [Requisitos para publicar datos](https://github.com/codeforspain/datos/issues/12)
+* [Mejor forma para estar al tanto de lo que se avanza en Code For Spain](https://github.com/codeforspain/datos/issues/14)
 * [Experiencias con iniciativas parecidas a esta](https://github.com/codeforspain/datos/issues/11)
+
 
 ## Categorías
 - [Regiones administrativas] (#regiones-administrativas)
