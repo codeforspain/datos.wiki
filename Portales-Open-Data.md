@@ -97,6 +97,9 @@
 
 * Civio: algunos de sus [conjuntos de datos liberados](https://github.com/civio/civio/wiki/Conjuntos-de-datos), y el [código de sus proyectos](https://github.com/civio).
 
+* OKFN
+  * [Censo de Open Data y sus niveles de calidad](http://census.okfn.org/)
+
 ### Blogs
 
 * [Consejo Superior Geográfico] (http://blog-idee.blogspot.com.es/)
