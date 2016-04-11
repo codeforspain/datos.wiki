@@ -154,11 +154,11 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
 
   * ###**Codigos Postales**
 
-    1. _URL_: https://www.google.com/fusiontables/DataSource?docid=1zxjMJI30J793mCG5lkeqBZahcsh1GxVOu8H8wSmo#map:id=3
+    1. _URL_: https://dl.dropboxusercontent.com/u/1743/Open%20Data/CodigosPostales.csv
+
+       _Descripción_: Listado de todos los códigos postales, con sus coordenadas centrales, ciudad, provincia y comunidad.
 
        _Origen_: Correos
-
-       _Notas_: Los polígonos no están completos, hay que revisarlos
 
     2. _URL_: [Geometrías de los códigos postales en España en un único Shapefile] (https://dl.dropboxusercontent.com/u/1442140/codigos-postales-ES.zip) o bien [la fuente original por provincias] (http://www.cartociudad.es/portal/web/guest/que-es-cartociudad)
        
