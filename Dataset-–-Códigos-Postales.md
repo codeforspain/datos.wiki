@@ -1,3 +1,8 @@
+**Responsable**: @fesja
+
+
+Info:
+
 - Coordenadas (latitud y longitud)
 - Con ciudades y barrios
 - GeoJSON
