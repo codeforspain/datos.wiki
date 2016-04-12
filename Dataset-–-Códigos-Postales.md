@@ -1,0 +1,4 @@
+- Coordenadas (latitud y longitud)
+- Con ciudades y barrios
+- GeoJSON
+- Actualizado al menos cada año
