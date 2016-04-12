@@ -1,0 +1,4 @@
+- Dividido por departamento gubernamental y subdepartamento
+- El presupuesto debe incluir descripciones relativas a las diferentes secciones del presupuesto.
+- Por pais, comunidad, diputaciones y ciudades
+- Actualizado una vez al año.
