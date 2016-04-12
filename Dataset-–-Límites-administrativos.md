@@ -1,0 +1,3 @@
+- Nombre del polígono (comunidad, provincia, diputación, ciudad, barrio)
+- GeoJSON
+- Actualizado al menos cada año
