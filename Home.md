@@ -329,7 +329,9 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
     _Licencia_:
 
   * ###**Farmacias y Botiquines** 
-  
+    - Farmacias de guardia: formulario con información geoposicionada
+        _URL_: [Link](http://www.cofm.es/es/farmacias/farmacias-de-guardia/)
+
     - Euskadi
       
       _URL_: [Farmacias] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Farmacias.zip) y [Botiquines] (http://www.geo.euskadi.net/cartografia/DatosDescarga/Salud/Farmacias_y_Botiquines/Botiquines.zip)
