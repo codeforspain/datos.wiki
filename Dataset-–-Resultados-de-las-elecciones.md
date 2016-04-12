@@ -1,3 +1,5 @@
+**Responsable**: ?
+
 - Todas las contiendas electorales
 - Por pais, comunidad y ciudades
 - Incluir número de votos registrados, en blanco, no válidos, nulos
