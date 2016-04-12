@@ -1,3 +1,5 @@
+**Responsable**: @jpaulet
+
 - Dividido por departamento gubernamental y subdepartamento
 - El presupuesto debe incluir descripciones relativas a las diferentes secciones del presupuesto.
 - Por pais, comunidad, diputaciones y ciudades
@@ -8,5 +10,3 @@
 > https://github.com/civio/pge-parser/tree/master/output
 
 Perfecto! También existe la gente de http://muneval.es y yo también he hecho alguna que otra prueba, però sin la experiencia de David, pero también me uno. 
-
-+ @jpaulet
