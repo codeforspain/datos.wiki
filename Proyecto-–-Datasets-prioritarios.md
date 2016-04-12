@@ -4,6 +4,8 @@ En esta página [hemos definido los requisitos](https://github.com/codeforspain/
 
 La idea es que en cada página se vaya poniendo lo definido: cual es la fuente, en qué estado está, si hace falta reformateo, quien lo está haciendo, definición de la estructura de CSV, JSON y GeoJSON, documentación, licencia, etc. Luego esta información se mostrará en la web que tengamos con las fuentes.
 
+[@jpaulet nos recomienda](https://github.com/codeforspain/datos/issues/6#issuecomment-208829133) que todos nos leamos el [OpenData Goldbook](http://www.europeandataportal.eu/en/content/providing-data/open-data-goldbook), especialmente los bloques amarillos.
+
 Estos son los datasets elegidos:
 
 1. [Límites administrativos](https://github.com/codeforspain/datos/wiki/Dataset-%E2%80%93-L%C3%ADmites-administrativos)
