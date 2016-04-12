@@ -1,9 +1,14 @@
 Vamos a tener un repositorio dentro de la organización codeforspain para cada dataset. Si no tenéis permiso, avisad a @fesja y os da permiso para crear el repo. De cara a homogeneizar la estructura del repo, vamos a definirlo aquí. Esta estructura está sacada de https://github.com/datasets
 
+Nombre del repo: `ds-codigos-postales`. Asi sabremos que todos los repos que comienzan por `ds-` son datasets.
+
+* `archive/` – Directorio para guardar archivos fuente que se necesiten guardar en el repo
 * `data/`
-  * `` – carpeta con el CSV, JSON y GeoJSON
+  * `codigos-postales.csv`
+  * `codigos-postales.json`
+  * `codigos-postales.geojson` ¿o `codigos-postales-geo.json`? 
 * `scripts/`
-  * `process.{py/rb/php}` – script para recrear los datos
+  * `process.{py/rb/php/*}` – Script para recrear los datos
   * `README.md` – Documentar los requisitos y las instrucciones para ejecutar el script
 * `datapackage.json` – [Un ejemplo](https://github.com/datasets/commodity-prices/blob/master/datapackage.json)
 * `Makefile` – Si se necesita
