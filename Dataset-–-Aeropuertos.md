@@ -1,4 +1,4 @@
-*Responsable: *
+**Responsable: **
 Colaboradores: @valenmope
 
 - Incluir coordenadas
