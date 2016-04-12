@@ -21,5 +21,5 @@ Para convertir de shp a geojson: http://ben.balter.com/2013/06/26/how-to-convert
 
 El geojson de los códigos postales de España: https://dl.dropboxusercontent.com/u/1442140/codigos-postale.geojson
 Un par de Screenshots de info en QGIS:
-![Codigos-Postales-General](https://www.dropbox.com/s/xulearx2xehoreq/Screenshot%202016-04-12%2013.18.55.png?dl=0)
-![Codigos-Postales-Detalle](https://www.dropbox.com/s/62df1ddt4u7jls0/Screenshot%202016-04-12%2013.19.42.png?dl=0)
+![Codigos-Postales-General](https://dl.dropboxusercontent.com/u/1442140/Screenshot%202016-04-12%2013.18.55.png)
+![Codigos-Postales-Detalle](https://dl.dropboxusercontent.com/u/1442140/Screenshot%202016-04-12%2013.19.42.png)
