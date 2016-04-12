@@ -1,5 +1,9 @@
 En esta página se recopilan las decisiones ya tomadas.
 
+### Datasets prioritarios
+
+[Enlace a la lista](https://github.com/codeforspain/datos/wiki/Proyecto-%E2%80%93-Datasets-prioritarios)
+
 ### Formatos y estándares a seguir
 
 Vamos a tener los datos en los siguientes formatos:
