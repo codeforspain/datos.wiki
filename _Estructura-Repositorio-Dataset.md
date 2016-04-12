@@ -1,6 +1,8 @@
 Vamos a tener un repositorio dentro de la organización codeforspain para cada dataset. Si no tenéis permiso, avisad a @fesja y os da permiso para crear el repo. De cara a homogeneizar la estructura del repo, vamos a definirlo aquí. Esta estructura está sacada de https://github.com/datasets
 
-Nombre del repo: `ds-codigos-postales`. Asi sabremos que todos los repos que comienzan por `ds-` son datasets.
+*Nombre del repo*: `ds-codigos-postales`. 
+
+Así sabremos que todos los repos que comienzan por `ds-` son datasets.
 
 * `archive/` – Directorio para guardar archivos fuente que se necesiten guardar en el repo
 * `data/`
