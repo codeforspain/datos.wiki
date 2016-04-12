@@ -1,0 +1,2 @@
+- Incluir coordenadas
+- Actualizar al menos cada año
