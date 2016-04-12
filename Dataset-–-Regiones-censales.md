@@ -1,0 +1,3 @@
+- Detalles del censo
+- GeoJSON
+- Actualizado cuando el censo se actualiza
