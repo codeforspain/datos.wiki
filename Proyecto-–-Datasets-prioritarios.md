@@ -2,7 +2,7 @@ El primer proyecto de Code For Spain consiste en comprobar si los datasets defin
 
 En esta página [hemos definido los requisitos](https://github.com/codeforspain/datos/wiki/Requisitos-para-publicar-datos).
 
-La idea es que en cada página se vaya poniendo lo definido: cual es la fuente, en qué estado está, si hace falta reformateo, quien lo está haciendo, definición de la estructura de CSV, JSON y GeoJSON, documentación, etc. Luego esta información se mostrará en la web que tengamos con las fuentes.
+La idea es que en cada página se vaya poniendo lo definido: cual es la fuente, en qué estado está, si hace falta reformateo, quien lo está haciendo, definición de la estructura de CSV, JSON y GeoJSON, documentación, licencia, etc. Luego esta información se mostrará en la web que tengamos con las fuentes.
 
 Estos son los datasets elegidos:
 
