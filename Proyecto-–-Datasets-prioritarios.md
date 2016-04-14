@@ -4,7 +4,7 @@ El primer proyecto de Code For Spain consiste en comprobar si los datasets defin
 
 ## Recomendaciones
 
-Vamos a crear un repositorio en esta organización por cada dataset, [el repo deberá seguir esta estructura](https://github.com/codeforspain/datos/wiki/_Estructura-Repositorio-Dataset).
+Vamos a crear un repositorio en esta organización por cada dataset, [el repo deberá seguir esta estructura](https://github.com/codeforspain/datos/wiki/_Estructura-Repositorio-Dataset). Las dudas, preguntas y documentación irán en cada repositorio, en vez de en el central.
 
 En esta página [hemos definido los requisitos para tener un dataset de calidad](https://github.com/codeforspain/datos/wiki/Requisitos-para-publicar-datos).
 
