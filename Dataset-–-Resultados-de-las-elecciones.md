@@ -1,4 +1,4 @@
-**Responsable**: ?
+**Responsable**: @esebastian
 
 - Todas las contiendas electorales
 - Por pais, comunidad y ciudades
