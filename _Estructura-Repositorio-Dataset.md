@@ -17,3 +17,8 @@ Así sabremos que todos los repos que comienzan por `ds-` son datasets.
 * `README.md` – Documentar qué datos se incluyen en este repositorio incluyendo ejemplos para que no haga falta abrir el CSV, incluir la licencia, enlace a la fuente
 
 
+## `data/`
+
+Hemos acordado que:
+
+- [los archivos con el mismo tipo de datos se intenten agrupar en solo archivo](https://github.com/codeforspain/datos/issues/23). Por ejemplo, si estamos sacando los límites administrativos, en vez de tener un archivo de Canarias y otro del resto del territorio (como está en la fuente original), saquemos un fichero único. Si es un archivo muy grande, se puede crear un archivo por cada comunidad. Pero o todos juntos o todos separados.
