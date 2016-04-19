@@ -22,3 +22,4 @@ Así sabremos que todos los repos que comienzan por `ds-` son datasets.
 Hemos acordado que:
 
 - [los archivos con el mismo tipo de datos se intenten agrupar en solo archivo](https://github.com/codeforspain/datos/issues/23). Por ejemplo, si estamos sacando los límites administrativos, en vez de tener un archivo de Canarias y otro del resto del territorio (como está en la fuente original), saquemos un fichero único. Si es un archivo muy grande, se puede crear un archivo por cada comunidad. Pero o todos juntos o todos separados.
+- si los datos están relacionados con una organización administrativa (pais, comunidad, municipio, comarca), [se debe incluir el código INE por cada una](https://github.com/codeforspain/datos/issues/22). Si falta algún código INE, el dataset no vale; por tanto hay que revisar qué elementos no concuerdan. Para hacer el matching se puede usar el repositorio de organizaciones administrativas (pendiente de creación)
