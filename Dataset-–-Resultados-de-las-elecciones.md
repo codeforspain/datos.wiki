@@ -9,3 +9,10 @@
 
 Metodología y fuentes de los datos de InfoElectoral:
 http://www.infoelectoral.interior.es/min/ayuda.html
+
+@capCoursera
+
+> Para un proyecto personal me entretuve en hacer un código en R para procesar los ficheros del Ministerio del Interior (enlace de @martgnz). Esos ficheros ya contienen TODOS los datos de la elección a nivel de mesa (sólo a partir de cierto momento). Está en https://github.com/capCoursera/elecResultSpain (rama develop).
+> De mis observaciones sobre el tema (y limitando el alcance a España): los datos de Interior son exhaustivos pero sólo se publican para descargar cuando son del todo oficiales en el BOE + un plazo indeterminado. El formato es muy ochentero (fixed length records) pero está documentado y ha sido consistente a lo largo del tiempo. Ejemplo: las municipales de 2015 las pude descargar el 24-1-2016 pero en Navidades no estaban. Las autonómicas van a ser toda una aventura.
+> Count me in.
+
