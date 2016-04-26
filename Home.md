@@ -250,11 +250,12 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
     - Positren: http://positren.nebulacodex.com/?pos=39.297362,-3.700473,7
 
   * ###**Estaciones de bici pública**
+      * **Citybik** es un proyecto español que agrupa información de todos los sistemas de bici pública del mundo. En España están todas menos Bicimad (Madrid). La API devuelve ubicación de estaciones y disponibilidad. http://api.citybik.es/v2/ 
+
       * **Valencia**
           + [Ubicación Estaciones] (http://www.valenbisi.es/service/carto)
           + [Detalle Estación] (http://www.valenbisi.es/service/stationdetails/valence/15
-
-    - [Citybik] (http://api.citybik.es/v2/): un proyecto español que agrupa información de todos los sistemas de bici pública del mundo. En España están todas menos Bicimad (Madrid). La API devuelve ubicación de estaciones y disponibilidad.
+   
  
 
   * ###**Aparcamientos públicos (por zonas)**
