@@ -245,20 +245,17 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
 
   * ###**Autobús**
 
- * **EMT Madrid** 
-+ Está todo aquí: http://opendata.emtmadrid.es/
-+ [Datos estáticos: GTFS, incidencias, calendario, paradas, líneas] (http://opendata.emtmadrid.es/Datos-estaticos)
-+ [Datos en tiempo real de paso por parada] (https://openbus.emtmadrid.es:9443/emt-proxy-server/last/geo/GetArriveStop.php)
+    * **EMT Madrid** 
+      * Está todo aquí: http://opendata.emtmadrid.es/
+      * [Datos estáticos: GTFS, incidencias, calendario, paradas, líneas] (http://opendata.emtmadrid.es/Datos-estaticos)
+      * [Datos en tiempo real de paso por parada] (https://openbus.emtmadrid.es:9443/emt-proxy-server/last/geo/GetArriveStop.php)
 
+    * **TMB Barcelona (bus y metro)** 
+      * [Datos estáticos en GTFS] (http://www.tmb.cat/es/dades-en-format-gtfs)
+      * [Datos en tiempo real] (http://www.tmb.cat/es/dades-en-temps-real)
 
-* **TMB Barcelona (bus y metro)** 
-+ [Datos estáticos en GTFS] (http://www.tmb.cat/es/dades-en-format-gtfs)
-+ [Datos en tiempo real] (http://www.tmb.cat/es/dades-en-temps-real)
-
-* **Autobuses interurbanos de Cataluña**
-+ [Datos estáticos de paradas, líneas y horarios en RTP] (http://dadesobertes.gencat.cat/es/cercador/detall-cataleg/?id=7372): utilizan una nomenclatura interna que no se corresponde con la realidad, pero al menos existen. 
-
-
+    * **Autobuses interurbanos de Cataluña**
+      * [Datos estáticos de paradas, líneas y horarios en RTP] (http://dadesobertes.gencat.cat/es/cercador/detall-cataleg/?id=7372): utilizan una nomenclatura interna que no se corresponde con la realidad, pero al menos existen. 
 
   * ###**Tren**
 
