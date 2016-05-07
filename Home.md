@@ -252,6 +252,7 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
 
     * **TMB Barcelona (bus y metro)** 
       * [Datos estáticos en GTFS] (http://www.tmb.cat/es/dades-en-format-gtfs)
+         * [Paradas de metro den CSV](https://dl.dropboxusercontent.com/u/1743/Open%20Data/MetroBarcelona.csv)
       * [Datos en tiempo real] (http://www.tmb.cat/es/dades-en-temps-real)
 
     * **Autobuses interurbanos de Cataluña**
