@@ -149,8 +149,6 @@ En la pestaña Issues estamos debatiendo los siguientes temas:
 
    _Otros enlaces de interés_:
    - Gema de Ruby [INE Places](https://github.com/populatetools/ine-places) para trabajar con autonomías, provincias y municipios.
-   - [Scripts para descargar los datos en formato JSON](https://github.com/inigoflores/spanish-administrative-data)
-
 
   * ###**Barrios**
 
