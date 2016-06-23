@@ -15,4 +15,5 @@
 
 @jorgedanoz
 > Añado GADM (Global Administrative Areas, or Administrative Boundaries) que según tengo entendido es la de mayor resolución y fiabilidad. Corregidme si me equivoco.
+
 [Global Administrative Areas](http://www.gadm.org/ "Global Administrative Areas")
