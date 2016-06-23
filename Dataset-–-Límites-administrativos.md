@@ -12,3 +12,6 @@
 
 @jalbertoroman
 > Con respecto a límites administrativos, lo que hay publicado a escala 1:25.000: Comunidades Autónomas, Provincias, Municipios, Comarcas Agrarias, Comarcas Ganaderas. 
+
+@jorgedanoz
+> Añado GADM (Global Administrative Areas, or Administrative Boundaries) que según tengo entendido es la de mayor resolución y fiabilidad. Corregidme si me equivoco.
