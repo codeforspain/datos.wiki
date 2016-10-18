@@ -103,3 +103,7 @@
 ### Blogs
 
 * [Consejo Superior Geográfico] (http://blog-idee.blogspot.com.es/)
+
+### Otras 2600 fuentes (world wide)
+
+[A comprehensive list of 2600+ Open Data Portals around the world](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)
